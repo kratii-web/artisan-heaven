@@ -1,0 +1,645 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop — Artisan Haven | Handcrafted Products</title>
+    <meta name="description"
+        content="Browse our curated collection of handcrafted home decor, jewelry, gifts, and DIY kits. Each piece is ethically made by skilled artisans.">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon"
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏺</text></svg>">
+</head>
+
+<body>
+
+    <!-- ==================== NAVBAR ==================== -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <a href="index.html" class="nav-logo">
+                <span class="logo-icon">
+                    <svg viewBox="0 0 24 24">
+                        <path
+                            d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z" />
+                    </svg>
+                </span>
+                Artisan Haven
+            </a>
+            <div class="nav-links" id="navLinks">
+                <a href="index.html">Home</a>
+                <a href="shop.html" class="active">Shop</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+                <div class="nav-cart" id="navCart">
+                    <svg viewBox="0 0 24 24">
+                        <path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4zM3 6h18M16 10a4 4 0 01-8 0" />
+                    </svg>
+                    <span class="cart-count" id="cartCount">0</span>
+                </div>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <span></span><span></span><span></span>
+            </div>
+        </div>
+    </nav>
+    <div class="nav-overlay" id="navOverlay"></div>
+
+    <!-- ==================== PAGE HERO ==================== -->
+    <section class="page-hero">
+        <div class="container">
+            <div class="breadcrumb fade-up">
+                <a href="index.html">Home</a>
+                <span>/</span>
+                <span>Shop</span>
+            </div>
+            <h1 class="fade-up">Our Collection</h1>
+            <p class="fade-up">Every piece is a testament to the beauty of handmade artistry. Browse, discover, and find
+                something you'll treasure.</p>
+        </div>
+    </section>
+
+    <!-- ==================== SHOP ==================== -->
+    <section class="section-padding">
+        <div class="container">
+            <!-- Toolbar -->
+            <div class="shop-toolbar fade-up">
+                <div class="shop-filters" id="shopFilters">
+                    <button class="filter-btn active" data-category="all">All</button>
+                    <button class="filter-btn" data-category="home-decor">Home Decor</button>
+                    <button class="filter-btn" data-category="jewelry">Jewelry</button>
+                    <button class="filter-btn" data-category="gifts">Gifts</button>
+                    <button class="filter-btn" data-category="diy-kits">DIY Kits</button>
+                </div>
+                <div class="shop-sort">
+                    <select id="shopSort" aria-label="Sort products">
+                        <option value="featured">Featured</option>
+                        <option value="price-low">Price: Low to High</option>
+                        <option value="price-high">Price: High to Low</option>
+                        <option value="newest">Newest First</option>
+                        <option value="popular">Most Popular</option>
+                    </select>
+                </div>
+            </div>
+
+            <p class="shop-result-count fade-up" id="resultCount">Showing 16 products</p>
+
+            <!-- Products Grid -->
+            <div class="products-grid stagger-children" id="shopProducts">
+                <!-- Product 1 -->
+                <div class="product-card fade-up" data-category="home-decor" data-price="48" data-popularity="23"
+                    data-date="2026-02">
+                    <div class="product-img">
+                        <img src="https://images.unsplash.com/photo-1578500494198-246f612d3b3d?w=500&q=80"
+                            alt="Artisan Ceramic Planter">
+                        <span class="product-badge new">New</span>
+                        <div class="product-actions">
+                            <button title="Add to wishlist" aria-label="Add to wishlist"><svg viewBox="0 0 24 24">
+                                    <path
+                                        d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z" />
+                                </svg></button>
+                            <button class="add-to-cart-btn" title="Add to cart" aria-label="Add to cart"><svg
+                                    viewBox="0 0 24 24">
+                                    <path
+                                        d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4zM3 6h18M16 10a4 4 0 01-8 0" />
+                                </svg></button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Home Decor</span>
+                        <h4>Artisan Ceramic Planter</h4>
+                        <div class="product-price"><span class="current">$48.00</span></div>
+                        <div class="product-rating">
+                            <div class="stars">★★★★★</div><span class="count">(23)</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="product-card fade-up" data-category="jewelry" data-price="36" data-popularity="47"
+                    data-date="2025-11">
+                    <div class="product-img">
+                        <img src="https://images.unsplash.com/photo-1611591437281-460bfbe1220a?w=500&q=80"
+                            alt="Hammered Gold Drop Earrings">
+                        <span class="product-badge bestseller">Bestseller</span>
+                        <div class="product-actions">
+                            <button title="Add to wishlist" aria-label="Add to wishlist"><svg viewBox="0 0 24 24">
+                                    <path
+                                        d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z" />
+                                </svg></button>
+                            <button class="add-to-cart-btn" title="Add to cart" aria-label="Add to cart"><svg
+                                    viewBox="0 0 24 24">
+                                    <path
+                                        d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4zM3 6h18M16 10a4 4 0 01-8 0" />
+                                </svg></button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Jewelry</span>
+                        <h4>Hammered Gold Drop Earrings</h4>
+                        <div class="product-price"><span class="current">$36.00</span></div>
+                        <div class="product-rating">
+                            <div class="stars">★★★★★</div><span class="count">(47)</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="product-card fade-up" data-category="home-decor" data-price="28" data-popularity="31"
+                    data-date="2026-01">
+                    <div class="product-img">
+                        <img src="https://images.unsplash.com/photo-1602028915047-37269d1a73f7?w=500&q=80"
+                            alt="Beeswax Pillar Candle Set">
+                        <span class="product-badge sale">-20%</span>
+                        <div class="product-actions">
+                            <button title="Add to wishlist" aria-label="Add to wishlist"><svg viewBox="0 0 24 24">
+                                    <path
+                                        d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z" />
+                                </svg></button>
+                            <button class="add-to-cart-btn" title="Add to cart" aria-label="Add to cart"><svg
+                                    viewBox="0 0 24 24">
+                                    <path
+                                        d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4zM3 6h18M16 10a4 4 0 01-8 0" />
+                                </svg></button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Home Decor</span>
+                        <h4>Beeswax Pillar Candle Set</h4>
+                        <div class="product-price"><span class="current">$28.00</span><span
+                                class="original">$35.00</span></div>
+                        <div class="product-rating">
+                            <div class="stars">★★★★☆</div><span class="count">(31)</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 4 -->
+                <div class="product-card fade-up" data-category="home-decor" data-price="62" data-popularity="19"
+                    data-date="2025-10">
+                    <div class="product-img">
+                        <img src="https://images.unsplash.com/photo-1606760227091-3dd870d97f1d?w=500&q=80"
+                            alt="Bohemian Macramé Wall Hanging">
+                        <div class="product-actions">
+                            <button title="Add to wishlist" aria-label="Add to wishlist"><svg viewBox="0 0 24 24">
+                                    <path
+                                        d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z" />
+                                </svg></button>
+                            <button class="add-to-cart-btn" title="Add to cart" aria-label="Add to cart"><svg
+                                    viewBox="0 0 24 24">
+                                    <path
+                                        d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4zM3 6h18M16 10a4 4 0 01-8 0" />
+                                </svg></button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Home Decor</span>
+                        <h4>Bohemian Macramé Wall Hanging</h4>
+                        <div class="product-price"><span class="current">$62.00</span></div>
+                        <div class="product-rating">
+                            <div class="stars">★★★★★</div><span class="count">(19)</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 5 -->
+                <div class="product-card fade-up" data-category="gifts" data-price="24" data-popularity="56"
+                    data-date="2026-02">
+                    <div class="product-img">
+                        <img src="https://images.unsplash.com/photo-1596461404969-9ae70f2830c1?w=500&q=80"
+                            alt="Botanical Soap Gift Set">
+                        <span class="product-badge new">New</span>
+                        <div class="product-actions">
+                            <button title="Add to wishlist" aria-label="Add to wishlist"><svg viewBox="0 0 24 24">
+                                    <path
+                                        d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z" />
+                                </svg></button>
+                            <button class="add-to-cart-btn" title="Add to cart" aria-label="Add to cart"><svg
+                                    viewBox="0 0 24 24">
+                                    <path
+                                        d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4zM3 6h18M16 10a4 4 0 01-8 0" />
+                                </svg></button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Gifts</span>
+                        <h4>Botanical Soap Gift Set</h4>
+                        <div class="product-price"><span class="current">$24.00</span></div>
+                        <div class="product-rating">
+                            <div class="stars">★★★★★</div><span class="count">(56)</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 6 -->
+                <div class="product-card fade-up" data-category="home-decor" data-price="42" data-popularity="14"
+                    data-date="2025-12">
+                    <div class="product-img">
+                        <img src="https://images.unsplash.com/photo-1617038260897-41a1f14a8ca0?w=500&q=80"
+                            alt="Hand-Woven Storage Basket">
+                        <div class="product-actions">
+                            <button title="Add to wishlist" aria-label="Add to wishlist"><svg viewBox="0 0 24 24">
+                                    <path
+                                        d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z" />
+                                </svg></button>
+                            <button class="add-to-cart-btn" title="Add to cart" aria-label="Add to cart"><svg
+                                    viewBox="0 0 24 24">
+                                    <path
+                                        d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4zM3 6h18M16 10a4 4 0 01-8 0" />
+                                </svg></button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Home Decor</span>
+                        <h4>Hand-Woven Storage Basket</h4>
+                        <div class="product-price"><span class="current">$42.00</span></div>
+                        <div class="product-rating">
+                            <div class="stars">★★★★☆</div><span class="count">(14)</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 7 -->
+                <div class="product-card fade-up" data-category="jewelry" data-price="54" data-popularity="38"
+                    data-date="2025-09">
+                    <div class="product-img">
+                        <img src="https://images.unsplash.com/photo-1573408301185-9146fe634ad0?w=500&q=80"
+                            alt="Moonstone Pendant Necklace">
+                        <span class="product-badge bestseller">Bestseller</span>
+                        <div class="product-actions">
+                            <button title="Add to wishlist" aria-label="Add to wishlist"><svg viewBox="0 0 24 24">
+                                    <path
+                                        d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z" />
+                                </svg></button>
+                            <button class="add-to-cart-btn" title="Add to cart" aria-label="Add to cart"><svg
+                                    viewBox="0 0 24 24">
+                                    <path
+                                        d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4zM3 6h18M16 10a4 4 0 01-8 0" />
+                                </svg></button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Jewelry</span>
+                        <h4>Moonstone Pendant Necklace</h4>
+                        <div class="product-price"><span class="current">$54.00</span></div>
+                        <div class="product-rating">
+                            <div class="stars">★★★★★</div><span class="count">(38)</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 8 -->
+                <div class="product-card fade-up" data-category="diy-kits" data-price="38" data-popularity="29"
+                    data-date="2026-02">
+                    <div class="product-img">
+                        <img src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?w=500&q=80"
+                            alt="Botanical Watercolor Kit">
+                        <span class="product-badge new">New</span>
+                        <div class="product-actions">
+                            <button title="Add to wishlist" aria-label="Add to wishlist"><svg viewBox="0 0 24 24">
+                                    <path
+                                        d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z" />
+                                </svg></button>
+                            <button class="add-to-cart-btn" title="Add to cart" aria-label="Add to cart"><svg
+                                    viewBox="0 0 24 24">
+                                    <path
+                                        d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4zM3 6h18M16 10a4 4 0 01-8 0" />
+                                </svg></button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">DIY Kits</span>
+                        <h4>Botanical Watercolor Kit</h4>
+                        <div class="product-price"><span class="current">$38.00</span></div>
+                        <div class="product-rating">
+                            <div class="stars">★★★★★</div><span class="count">(29)</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 9 -->
+                <div class="product-card fade-up" data-category="gifts" data-price="32" data-popularity="42"
+                    data-date="2025-11">
+                    <div class="product-img">
+                        <img src="https://images.unsplash.com/photo-1549488344-1f9b8d2bd1f3?w=500&q=80"
+                            alt="Lavender Linen Sachets">
+                        <span class="product-badge bestseller">Bestseller</span>
+                        <div class="product-actions">
+                            <button title="Add to wishlist" aria-label="Add to wishlist"><svg viewBox="0 0 24 24">
+                                    <path
+                                        d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z" />
+                                </svg></button>
+                            <button class="add-to-cart-btn" title="Add to cart" aria-label="Add to cart"><svg
+                                    viewBox="0 0 24 24">
+                                    <path
+                                        d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4zM3 6h18M16 10a4 4 0 01-8 0" />
+                                </svg></button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Gifts</span>
+                        <h4>Lavender Linen Sachets</h4>
+                        <div class="product-price"><span class="current">$32.00</span></div>
+                        <div class="product-rating">
+                            <div class="stars">★★★★★</div><span class="count">(42)</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 10 -->
+                <div class="product-card fade-up" data-category="jewelry" data-price="44" data-popularity="25"
+                    data-date="2026-01">
+                    <div class="product-img">
+                        <img src="https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?w=500&q=80"
+                            alt="Brass Cuff Bracelet">
+                        <div class="product-actions">
+                            <button title="Add to wishlist" aria-label="Add to wishlist"><svg viewBox="0 0 24 24">
+                                    <path
+                                        d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z" />
+                                </svg></button>
+                            <button class="add-to-cart-btn" title="Add to cart" aria-label="Add to cart"><svg
+                                    viewBox="0 0 24 24">
+                                    <path
+                                        d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4zM3 6h18M16 10a4 4 0 01-8 0" />
+                                </svg></button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Jewelry</span>
+                        <h4>Hammered Brass Cuff Bracelet</h4>
+                        <div class="product-price"><span class="current">$44.00</span></div>
+                        <div class="product-rating">
+                            <div class="stars">★★★★☆</div><span class="count">(25)</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 11 -->
+                <div class="product-card fade-up" data-category="diy-kits" data-price="46" data-popularity="17"
+                    data-date="2026-01">
+                    <div class="product-img">
+                        <img src="https://images.unsplash.com/photo-1582738411706-bfc8e691d1c2?w=500&q=80"
+                            alt="Macramé DIY Kit">
+                        <div class="product-actions">
+                            <button title="Add to wishlist" aria-label="Add to wishlist"><svg viewBox="0 0 24 24">
+                                    <path
+                                        d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z" />
+                                </svg></button>
+                            <button class="add-to-cart-btn" title="Add to cart" aria-label="Add to cart"><svg
+                                    viewBox="0 0 24 24">
+                                    <path
+                                        d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4zM3 6h18M16 10a4 4 0 01-8 0" />
+                                </svg></button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">DIY Kits</span>
+                        <h4>Macramé Plant Hanger Kit</h4>
+                        <div class="product-price"><span class="current">$46.00</span></div>
+                        <div class="product-rating">
+                            <div class="stars">★★★★★</div><span class="count">(17)</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 12 -->
+                <div class="product-card fade-up" data-category="gifts" data-price="58" data-popularity="33"
+                    data-date="2025-12">
+                    <div class="product-img">
+                        <img src="https://images.unsplash.com/photo-1544947950-fa07a98d237f?w=500&q=80"
+                            alt="Artisan Gift Box">
+                        <span class="product-badge sale">-15%</span>
+                        <div class="product-actions">
+                            <button title="Add to wishlist" aria-label="Add to wishlist"><svg viewBox="0 0 24 24">
+                                    <path
+                                        d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z" />
+                                </svg></button>
+                            <button class="add-to-cart-btn" title="Add to cart" aria-label="Add to cart"><svg
+                                    viewBox="0 0 24 24">
+                                    <path
+                                        d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4zM3 6h18M16 10a4 4 0 01-8 0" />
+                                </svg></button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Gifts</span>
+                        <h4>Curated Artisan Gift Box</h4>
+                        <div class="product-price"><span class="current">$58.00</span><span
+                                class="original">$68.00</span></div>
+                        <div class="product-rating">
+                            <div class="stars">★★★★★</div><span class="count">(33)</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 13 -->
+                <div class="product-card fade-up" data-category="home-decor" data-price="72" data-popularity="21"
+                    data-date="2025-10">
+                    <div class="product-img">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=500&q=80"
+                            alt="Handmade Ceramic Vase">
+                        <div class="product-actions">
+                            <button title="Add to wishlist" aria-label="Add to wishlist"><svg viewBox="0 0 24 24">
+                                    <path
+                                        d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z" />
+                                </svg></button>
+                            <button class="add-to-cart-btn" title="Add to cart" aria-label="Add to cart"><svg
+                                    viewBox="0 0 24 24">
+                                    <path
+                                        d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4zM3 6h18M16 10a4 4 0 01-8 0" />
+                                </svg></button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Home Decor</span>
+                        <h4>Sculptural Ceramic Vase</h4>
+                        <div class="product-price"><span class="current">$72.00</span></div>
+                        <div class="product-rating">
+                            <div class="stars">★★★★★</div><span class="count">(21)</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 14 -->
+                <div class="product-card fade-up" data-category="jewelry" data-price="29" data-popularity="61"
+                    data-date="2025-08">
+                    <div class="product-img">
+                        <img src="https://images.unsplash.com/photo-1603561591411-07134e71a2a9?w=500&q=80"
+                            alt="Minimalist Stacking Rings">
+                        <span class="product-badge bestseller">Bestseller</span>
+                        <div class="product-actions">
+                            <button title="Add to wishlist" aria-label="Add to wishlist"><svg viewBox="0 0 24 24">
+                                    <path
+                                        d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z" />
+                                </svg></button>
+                            <button class="add-to-cart-btn" title="Add to cart" aria-label="Add to cart"><svg
+                                    viewBox="0 0 24 24">
+                                    <path
+                                        d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4zM3 6h18M16 10a4 4 0 01-8 0" />
+                                </svg></button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Jewelry</span>
+                        <h4>Minimalist Stacking Rings Set</h4>
+                        <div class="product-price"><span class="current">$29.00</span></div>
+                        <div class="product-rating">
+                            <div class="stars">★★★★★</div><span class="count">(61)</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 15 -->
+                <div class="product-card fade-up" data-category="diy-kits" data-price="34" data-popularity="22"
+                    data-date="2026-03">
+                    <div class="product-img">
+                        <img src="https://images.unsplash.com/photo-1513519245088-0e12902e35ca?w=500&q=80"
+                            alt="Candle Making Kit">
+                        <span class="product-badge new">New</span>
+                        <div class="product-actions">
+                            <button title="Add to wishlist" aria-label="Add to wishlist"><svg viewBox="0 0 24 24">
+                                    <path
+                                        d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z" />
+                                </svg></button>
+                            <button class="add-to-cart-btn" title="Add to cart" aria-label="Add to cart"><svg
+                                    viewBox="0 0 24 24">
+                                    <path
+                                        d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4zM3 6h18M16 10a4 4 0 01-8 0" />
+                                </svg></button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">DIY Kits</span>
+                        <h4>Soy Candle Making Kit</h4>
+                        <div class="product-price"><span class="current">$34.00</span></div>
+                        <div class="product-rating">
+                            <div class="stars">★★★★★</div><span class="count">(22)</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 16 -->
+                <div class="product-card fade-up" data-category="gifts" data-price="26" data-popularity="44"
+                    data-date="2025-11">
+                    <div class="product-img">
+                        <img src="https://images.unsplash.com/photo-1607344645866-009c320b63e0?w=500&q=80"
+                            alt="Dried Flower Bouquet">
+                        <div class="product-actions">
+                            <button title="Add to wishlist" aria-label="Add to wishlist"><svg viewBox="0 0 24 24">
+                                    <path
+                                        d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z" />
+                                </svg></button>
+                            <button class="add-to-cart-btn" title="Add to cart" aria-label="Add to cart"><svg
+                                    viewBox="0 0 24 24">
+                                    <path
+                                        d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4zM3 6h18M16 10a4 4 0 01-8 0" />
+                                </svg></button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Gifts</span>
+                        <h4>Dried Wildflower Bouquet</h4>
+                        <div class="product-price"><span class="current">$26.00</span></div>
+                        <div class="product-rating">
+                            <div class="stars">★★★★★</div><span class="count">(44)</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="footer" id="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="nav-logo">
+                        <span class="logo-icon"><svg viewBox="0 0 24 24">
+                                <path
+                                    d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z" />
+                            </svg></span>
+                        Artisan Haven
+                    </a>
+                    <p>Handcrafted with heart, designed for life. We connect you with the world's most talented
+                        artisans.</p>
+                    <div class="footer-social">
+                        <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24">
+                                <path
+                                    d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z" />
+                            </svg></a>
+                        <a href="#" aria-label="Pinterest"><svg viewBox="0 0 24 24">
+                                <path
+                                    d="M12 0C5.373 0 0 5.372 0 12c0 5.084 3.163 9.426 7.627 11.174-.105-.949-.2-2.405.042-3.441.218-.937 1.407-5.965 1.407-5.965s-.359-.719-.359-1.782c0-1.668.967-2.914 2.171-2.914 1.023 0 1.518.769 1.518 1.69 0 1.029-.655 2.568-.994 3.995-.283 1.194.599 2.169 1.777 2.169 2.133 0 3.772-2.249 3.772-5.495 0-2.873-2.064-4.882-5.012-4.882-3.414 0-5.418 2.561-5.418 5.207 0 1.031.397 2.138.893 2.738a.36.36 0 01.083.345l-.333 1.36c-.053.22-.174.267-.402.161-1.499-.698-2.436-2.889-2.436-4.649 0-3.785 2.75-7.262 7.929-7.262 4.163 0 7.398 2.967 7.398 6.931 0 4.136-2.607 7.464-6.227 7.464-1.216 0-2.359-.631-2.75-1.378l-.748 2.853c-.271 1.043-1.002 2.35-1.492 3.146C9.57 23.812 10.763 24 12 24c6.627 0 12-5.373 12-12 0-6.628-5.373-12-12-12z" />
+                            </svg></a>
+                        <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24">
+                                <path
+                                    d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" />
+                            </svg></a>
+                    </div>
+                </div>
+                <div>
+                    <h4>Quick Links</h4>
+                    <div class="footer-links">
+                        <a href="shop.html">Shop All</a>
+                        <a href="about.html">Our Story</a>
+                        <a href="contact.html">Contact Us</a>
+                        <a href="#">FAQs</a>
+                        <a href="#">Shipping Info</a>
+                    </div>
+                </div>
+                <div>
+                    <h4>Categories</h4>
+                    <div class="footer-links">
+                        <a href="shop.html?category=home-decor">Home Decor</a>
+                        <a href="shop.html?category=jewelry">Jewelry</a>
+                        <a href="shop.html?category=gifts">Gifts</a>
+                        <a href="shop.html?category=diy-kits">DIY Kits</a>
+                    </div>
+                </div>
+                <div>
+                    <h4>Get in Touch</h4>
+                    <div class="footer-contact">
+                        <p><svg viewBox="0 0 24 24">
+                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                                <path d="M22 6l-10 7L2 6" />
+                            </svg> hello@artisanhaven.com</p>
+                        <p><svg viewBox="0 0 24 24">
+                                <path
+                                    d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z" />
+                            </svg> +1 (555) 123-4567</p>
+                        <p><svg viewBox="0 0 24 24">
+                                <path d="M21 10c0 6-9 13-9 13s-9-7-9-13a9 9 0 0118 0z" />
+                                <circle cx="12" cy="10" r="3" />
+                            </svg> Portland, Oregon</p>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span>&copy; 2026 Artisan Haven. All rights reserved.</span>
+                <div class="footer-bottom-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+        <svg viewBox="0 0 24 24">
+            <path d="M18 15l-6-6-6 6" />
+        </svg>
+    </button>
+
+    <div class="toast" id="toast">
+        <svg viewBox="0 0 24 24">
+            <path d="M22 11.08V12a10 10 0 11-5.93-9.14" />
+            <path d="M22 4L12 14.01l-3-3" />
+        </svg>
+        <span id="toastMessage">Item added to cart!</span>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
